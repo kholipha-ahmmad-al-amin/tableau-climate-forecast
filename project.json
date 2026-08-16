@@ -1,0 +1,17 @@
+{
+  "number": 307,
+  "name": "tableau-climate-forecast",
+  "title": "Tableau Climate Forecast",
+  "niche": "climate story visualization handoff",
+  "target_user": "data storytellers",
+  "primary_skill": "Tableau",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "fit a reproducible baseline trend to historical records for climate story visualization handoff.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain tableau-climate addresses climate story visualization handoff; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 31,
+  "workflow_index": 7
+}
